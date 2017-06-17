@@ -4,20 +4,24 @@ Siddhi is a *Query Language* and a *Library* developed by WSO2 Inc. for **Real-t
 
 The Siddhi CEP Library is originally written in Java 8.0. This is a Python wrapper on Siddhi CEP Java Library.
 
-# Quick Overwiew
+*Note: Siddhi CEP Python Library is a __work in progress__, as a project for Google Summer of Code 2017 Program.*
 
-1. Define your query using Siddhi.
+# Quick Demo
+
+**Step 1** - Define your query using Siddhi.
 ```sql
 define stream cseEventStream (symbol string, price float, volume long);
 @info(name = 'query1') from cseEventStream[volume < 150] select symbol,price insert into outputStream;
 ```
-2. Feed input events using Input Handler.
+For more details on Siddhi Query Language, refer [Siddhi Query Language Guide](https://docs.wso2.com/display/CEP420/SiddhiQL+Guide+3.1) in WSO2 Docs.
+
+**Step 2** - Feed input events using Input Handler.
 ```python
 inputHandler.send(["IBM",700.0,LongType(100)])
 inputHandler.send(["WSO2", 60.5, LongType(200)])
 ...
 ```
-3. Receive callbacks on output events.
+**Step 3** - Receive callbacks on output events.
 ```python
 class QueryCallbackImpl(QueryCallback):
     def receive(self, timestamp, inEvent, outEvent):
@@ -25,4 +29,7 @@ class QueryCallbackImpl(QueryCallback):
 executionPlanRuntime.addCallback("query1",ConcreteQueryCallback())
 ```
 
-Refer [Quick Demo](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quick-Demo) for complete code on above example.
+Refer [Full Quick Demo](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quick-Demo) for complete code on above example.
+
+# Installation
+Siddhi CEP can be installed as a Python Library from Source Code. No binary releases are available as of now.
