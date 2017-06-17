@@ -10,6 +10,9 @@ The following dependencies should be installed prior to installation of library.
 - Pyjnius (sudo pip install pyjnius)
 - PIP Package Manager for Python 3 (for installation)
 - Java 8.0 and Maven (maven is required for installation from source)
+- libboost for Python3 (`sudo apt-get install libboost-python-dev`)
+- g++ and other development tools
+  - `sudo apt-get install build-essential g++ autotools-dev libicu-dev build-essential libbz2-dev libboost-all-dev`
 
 # Installation
 This is the easiest method to install Siddhi CEP Python API to quickly try-out its features. Alternatively, you may download the source code and install from local copy if you are looking forward to contribute to the code.
