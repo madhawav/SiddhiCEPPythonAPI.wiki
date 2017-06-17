@@ -6,6 +6,11 @@ The Siddhi CEP Library is originally written in Java 8.0. This is a Python wrapp
 
 *Note: Siddhi CEP Python Library is a __work in progress__, as a project for Google Summer of Code 2017 Program.*
 
+# Content
+- Introduction (this page)
+- [Installation Guide](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Installation-Guide)
+- [Complete Quick Demo](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quick-Demo)
+
 # Quick Demo
 
 **Step 1** - Define your query using Siddhi.
