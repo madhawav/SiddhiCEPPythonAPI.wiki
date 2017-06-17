@@ -1,4 +1,4 @@
-The following example demonstrates a streaming events filter to detect stock records with volume exceeding 150.
+The following example demonstrates a streaming events filter to detect stock records with volume less than 150.
 
 **Initialization** - Initialize the Library and Imports
 ```python
