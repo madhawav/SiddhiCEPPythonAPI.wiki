@@ -10,6 +10,8 @@ executionPlan = "define stream cseEventStream (symbol string, price float, volum
 # Generate runtime
 executionPlanRuntime = siddhiManager.createExecutionPlanRuntime(executionPlan)
 ```
+For more details on Siddhi Query Language, refer [Siddhi Query Language Guide](https://docs.wso2.com/display/CEP420/SiddhiQL+Guide+3.1) in WSO2 Docs.
+
 **Step 2** - Define a listener for filtered events.
 ```python
 # Add listener to capture output events
