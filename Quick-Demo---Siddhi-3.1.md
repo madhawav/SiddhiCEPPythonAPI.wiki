@@ -1,11 +1,11 @@
-The following example demonstrates a streaming events filter to detect stock records with volume less than 150.
+The following example demonstrates a streaming events filter to detect stock records with volume less than 150. This code is written using Siddhi CEP Library for Siddhi 3.1.0.
 
 **Initialization** - Initialize the Library and Imports
 ```python
-from SiddhiCEP4.core.SiddhiManager import SiddhiManager
-from SiddhiCEP4.DataTypes.LongType import LongType
-from SiddhiCEP4.core.query.output.callback.QueryCallback import QueryCallback
-from SiddhiCEP4.core.util.EventPrinter import PrintEvent
+from SiddhiCEP3.core.SiddhiManager import SiddhiManager
+from SiddhiCEP3.DataTypes.LongType import LongType
+from SiddhiCEP3.core.query.output.callback.QueryCallback import QueryCallback
+from SiddhiCEP3.core.util.EventPrinter import PrintEvent
 ```
 
 **Step 1** - Define filter using Siddhi Query
