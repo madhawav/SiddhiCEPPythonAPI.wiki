@@ -44,7 +44,7 @@ executionPlanRuntime.addCallback("query1",ConcreteQueryCallback())
 INFO  EventPrinter - Events{ @timestamp = 1497708406678, inEvents = [Event{timestamp=1497708406678, id=-1, data=[IBM, 700.0], isExpired=false}], RemoveEvents = null }
 ...
 ```
-Refer [Full Quick Demo](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quick-Demo) for complete code on above example.
+Refer [Full Quick Demo](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quick-Demo---Siddhi-3.1) for complete code on above example.
 
 # Installation
 Siddhi CEP can be installed as a Python Library from Source Code. No binary releases are available as of now.
