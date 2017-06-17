@@ -22,19 +22,19 @@ Before installation, make sure all the prerequisites (dependencies) are resolved
 ## Install from Online Code
 Using the following PIP command, Siddhi CEP Python API can be directly installed from online code available in GitHub.
 ```
-pip3 install git+https://github.com/madhawav/SiddhiCEPPythonAPI.git
+pip install git+https://github.com/madhawav/SiddhiCEPPythonAPI.git
 ```
 *Note: In case of permission errors, use `sudo`*
 
 ## Install from Downloaded Code
 Navigate to source code root and execute the following PIP command.
 ```
-pip3 install .
+pip install .
 ```
 *Note the period (.) at end of command. In case of permission errors, use `sudo`*
 
 ## Uninstall
 If the library has been installed as explained above, it could be uninstalled using the following pip command.
 ```
-pip3 uninstall siddhi-cep
+pip uninstall siddhi-cep
 ```
