@@ -37,6 +37,7 @@ executionPlanRuntime.addCallback("query1",ConcreteQueryCallback())
 **Receive Outputs**
 ```log
 INFO  EventPrinter - Events{ @timestamp = 1497708406678, inEvents = [Event{timestamp=1497708406678, id=-1, data=[IBM, 700.0], isExpired=false}], RemoveEvents = null }
+...
 ```
 Refer [Full Quick Demo](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quick-Demo) for complete code on above example.
 
