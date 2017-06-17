@@ -4,7 +4,7 @@ Siddhi is a *Query Language* and a *Library* developed by WSO2 Inc. for **Real-t
 
 The Siddhi CEP Library is originally written in Java 8.0. This is a Python wrapper on Siddhi CEP Java Library.
 
-# Quick Demo
+# Quick Overwiew
 
 1. Define your query using Siddhi.
 ```sql
@@ -25,4 +25,4 @@ class QueryCallbackImpl(QueryCallback):
 executionPlanRuntime.addCallback("query1",ConcreteQueryCallback())
 ```
 
-Refer [Complete Quick Demo](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Complete-Quick-Demo) for complete code on above example.
+Refer [Quick Demo](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quick-Demo) for complete code on above example.
