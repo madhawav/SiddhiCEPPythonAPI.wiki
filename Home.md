@@ -33,3 +33,11 @@ Refer [Full Quick Demo](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quic
 
 # Installation
 Siddhi CEP can be installed as a Python Library from Source Code. No binary releases are available as of now.
+
+Refer [Installation Guide](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Installation-Guide) for installation prerequisites and other details. Using the following PIP command, it is possible to directly install Siddhi CEP Python API from online GitHub Repository.
+```
+pip3 install git+https://github.com/madhawav/SiddhiCEPPythonAPI.git
+```
+
+
+
