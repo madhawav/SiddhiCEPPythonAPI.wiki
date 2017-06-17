@@ -4,6 +4,10 @@ Siddhi is a *Query Language* and a *Library* developed by WSO2 Inc. for **Real-t
 
 The Siddhi CEP Library is originally written in Java 8.0. This is a Python wrapper on Siddhi CEP Java Library.
 
+The following versions of Siddhi CEP is covered by this Python wrapper.
+- Siddhi CEP 3.1.0 (Released Version)
+- Siddhi CEP 4.0-M7 (In Development Version)
+
 *Note: Siddhi CEP Python API is __work in progress__, as a project for Google Summer of Code 2017 Program.*
 
 # Content
@@ -12,6 +16,7 @@ The Siddhi CEP Library is originally written in Java 8.0. This is a Python wrapp
 - [Complete Quick Demo](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quick-Demo)
 
 # Quick Demo
+The following is a demo code on Python wrapper for Siddhi CEP 3.1.
 
 **Step 1** - Define your query using Siddhi.
 ```sql
