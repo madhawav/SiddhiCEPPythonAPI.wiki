@@ -16,7 +16,7 @@ The following versions of Siddhi CEP is covered by this Python wrapper.
 - [Complete Quick Demo](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quick-Demo)
 
 # Quick Demo
-The following is a demo code on Python wrapper for Siddhi CEP 3.1. For a demo on Siddhi CEP 4.0 (Snapshot-M7), refer [this link](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quick-Demo---Siddhi-4.0)
+The following is a demo code on Python wrapper for Siddhi CEP 3.1. For a demo on Siddhi CEP 4.0 (Snapshot-M7), refer [this link](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quick-Demo---Siddhi-4.0).
 
 **Step 1** - Define your query using Siddhi.
 ```sql
