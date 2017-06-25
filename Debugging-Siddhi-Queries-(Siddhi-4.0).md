@@ -24,8 +24,8 @@ class SiddhiDebuggerCallbackImpl(SiddhiDebuggerCallback):
         # Do assertions on event and check for special cases.
 
         # Obtain next debuggable element of breakpoint.
-        # Alternatively can call debugger.play() to ignore pending debuggable elements 
-        # and continue from breakpoint.
+        # Alternatively can call debugger.play() to ignore pending
+        # debuggable elements and continue from breakpoint.
         debugger.next()
 
 # Assign the debugger callback
