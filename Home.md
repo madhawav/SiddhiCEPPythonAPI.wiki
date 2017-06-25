@@ -11,12 +11,16 @@ The following versions of Siddhi CEP is covered by this Python wrapper.
 *Note: Siddhi CEP Python API is __work in progress__, as a project for Google Summer of Code 2017 Program.*
 
 # Content
-- Introduction (this page)
-- [Installation Guide](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Installation-Guide)
-- [Complete Quick Demo](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quick-Demo)
+* Introduction (this page)
+* [Installation Guide](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Installation-Guide)
+* Full Quick Demo
+  - [For Siddhi 4.0](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quick-Demo-(Siddhi-4.0))
+  - [For Siddhi 3.1](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quick-Demo-(Siddhi-3.1))
+* [Using Siddhi from Python](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Using-Siddhi-from-Python)
+* [Debugging Siddhi Queries](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Debugging-Siddhi-Queries-(Siddhi-4.0)) _(only applicable for Siddhi 4.0)_
 
 # Quick Demo
-The following is a demo code on Python wrapper for Siddhi CEP 3.1. For a demo on Siddhi CEP 4.0 (Snapshot-M7), refer [this link](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quick-Demo---Siddhi-4.0).
+The following is a demo code on Python wrapper for Siddhi CEP 3.1. For a demo on Siddhi CEP 4.0 (Snapshot-M7), refer [this link](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quick-Demo-(Siddhi-4.0)).
 
 **Step 1** - Define your query using Siddhi.
 ```sql
@@ -44,7 +48,7 @@ executionPlanRuntime.addCallback("query1",ConcreteQueryCallback())
 INFO  EventPrinter - Events{ @timestamp = 1497708406678, inEvents = [Event{timestamp=1497708406678, id=-1, data=[IBM, 700.0], isExpired=false}], RemoveEvents = null }
 ...
 ```
-Refer [Full Quick Demo](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quick-Demo---Siddhi-3.1) for complete code on above example.
+Refer [Full Quick Demo](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quick-Demo-(Siddhi-3.1)) for complete code on above example.
 
 # Installation
 Siddhi CEP can be installed as a Python Library from Source Code. No binary releases are available as of now.
