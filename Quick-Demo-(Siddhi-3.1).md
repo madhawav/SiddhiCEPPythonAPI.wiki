@@ -26,7 +26,7 @@ For more details on Siddhi Query Language, refer [Siddhi Query Language Guide](h
 class QueryCallbackImpl(QueryCallback):
     def receive(self, timestamp, inEvent, outEvent):
         PrintEvent(timestamp, inEvents, outEvents)
-executionPlanRuntime.addCallback("query1",ConcreteQueryCallback())
+executionPlanRuntime.addCallback("query1",QueryCallbackImpl())
 ```
 **Step 3** - Test filter using sample input events
 ```python
