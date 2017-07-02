@@ -24,7 +24,7 @@ For more details on Siddhi Query Language, refer [Siddhi Query Language Guide](h
 ```python
 # Add listener to capture output events
 class QueryCallbackImpl(QueryCallback):
-    def receive(self, timestamp, inEvent, outEvent):
+    def receive(self, timestamp, inEvents, outEvents):
         PrintEvent(timestamp, inEvents, outEvents)
 siddhiAppRuntime.addCallback("query1",QueryCallbackImpl())
 ```
