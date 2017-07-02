@@ -1,6 +1,9 @@
 The following example demonstrates a streaming events filter to detect stock records with volume less than 150. This code is written using Siddhi 4.0 (SNAPSHOT-M7) via Siddhi CEP Python Library.
 
 **Initialization** - Initialize the Library and Imports
+
+Add [this file](https://github.com/madhawav/SiddhiCEPPythonAPI/blob/master/log4j.xml) to working directory in order to enable log4j logging. Log4j is used by PrintEvent to generate output.
+
 ```python
 from SiddhiCEP4.DataTypes.LongType import LongType
 from SiddhiCEP4.core.SiddhiManager import SiddhiManager
