@@ -5,4 +5,14 @@ Compiled versions of Siddhi Extensions can be downloaded from [WSO2 Releases Mav
 * [Complete list of Ready Made Siddhi Extensions](https://docs.wso2.com/display/CEP400/SiddhiQL+Guide+3.0#SiddhiQLGuide3.0-SiddhiExtensions)
 
 Alternatively, [custom extensions](https://docs.wso2.com/display/CEP400/SiddhiQL+Guide+3.0#SiddhiQLGuide3.0-WritingCustomExtensions) can be written to suite users needs.
-# Adding Extensions to Siddhi Simulator
+# Loading Siddhi Extensions to Python Wrapper
+**All the required Siddhi extensions should be loaded prior to calling any methods  in Siddhi CEP Library**. The above statement excludes method _SiddhiLoader.addExtensionsPath_ which is used to load extensions. Therefore, as the very first step, load all the extensions you wish to use in your Python Program. 
+
+The extensions are loaded by providing the path of the extension JAR file to _SiddhiLoader.addExtensionsPath_ as follows.
+```python
+SiddhiLoader.addExtensionPath("path_to_extension_jar")
+```
+It is possible to include all the extension JARs in a directory by specifying the location of directory followed by `/*`.
+```python
+SiddhiLoader.addExtensionPath("path_of_directory_with_extension_jars/*")
+```
