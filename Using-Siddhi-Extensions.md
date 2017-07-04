@@ -6,9 +6,11 @@ Compiled versions of Siddhi Extensions can be downloaded from [WSO2 Releases Mav
 
 Alternatively, [custom extensions](https://docs.wso2.com/display/CEP400/SiddhiQL+Guide+3.0#SiddhiQLGuide3.0-WritingCustomExtensions) can be written to suite users needs.
 # Loading Siddhi Extensions to Python Wrapper
-**All the required Siddhi extensions should be loaded prior to calling any methods  in Siddhi CEP Library**. The above statement excludes method _SiddhiLoader.addExtensionsPath_ which is used to load extensions. Therefore, as the very first step, load all the extensions you wish to use in your Python Program. 
+**All the required Siddhi extensions should be loaded prior to calling any methods  in Siddhi CEP Library**. 
 
-The extensions are loaded by providing the path of the extension JAR file to _SiddhiLoader.addExtensionsPath_ as follows.
+The above statement excludes method _SiddhiLoader.addExtensionsPath()_ which is used to load extensions. Therefore, as the very first step, load all the extensions you wish to use in your Python Program. 
+
+The extensions are loaded by providing the path of the extension JAR file to _SiddhiLoader.addExtensionsPath()_ as follows.
 ```python
 SiddhiLoader.addExtensionPath("path_to_extension_jar")
 ```
@@ -16,3 +18,6 @@ It is possible to include all the extension JARs in a directory by specifying th
 ```python
 SiddhiLoader.addExtensionPath("path_of_directory_with_extension_jars/*")
 ```
+For loading most of the extensions, the above mentioned procedure is sufficient. However, for certain rare cases, it is required to manually configure the loaded extension with Siddhi Manager. In such cases, after loading the Siddhi Extension JAR as mentioned before, call `SiddhiManager.setExtension("Extension Name", "Fully Qualified Type Name of Extension-Class")` to configure the loaded extension with Siddhi Manager.
+
+For more details and potential use cases of extensions, refer [Extensions Tests for Siddhi 3.1](https://github.com/madhawav/SiddhiCEPPythonAPI/blob/master/Tests/SiddhiCEP3Tests/ExtensionsTest.py) and [Extensions Tests for Siddhi 4.x](https://github.com/madhawav/SiddhiCEPPythonAPI/blob/master/Tests/SiddhiCEP4Tests/ExtensionsTest.py).
